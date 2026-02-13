@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restoring European Values</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .container {
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+      max-width: 600px;
+      text-align: center;
+    }
+    input[type="password"] {
+      padding: 10px;
+      width: 80%;
+      margin-bottom: 15px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      border-radius: 6px;
+      border: none;
+      background-color: #007BFF;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    .message {
+      margin-top: 20px;
+      text-align: left;
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Restoring European Values</h2>
+    <input type="password" id="codeInput" placeholder="Enter secure code">
+    <br>
+    <button onclick="checkCode()">Submit</button>
+    <div class="message" id="message"></div>
+  </div>
+
+  <script>
+    const correctCode = "secure"; // De code die leerlingen moeten invoeren
+
+    function checkCode() {
+      const input = document.getElementById('codeInput').value.trim();
+      const messageDiv = document.getElementById('message');
+
+      if(input === correctCode) {
+        messageDiv.textContent = 
+`Europe is almost restored.
+Borders are open. Values are connected.
+But one core principle is still missing…
+Inclusion.
+A European digital penpal network tried to reconnect young people across Europe and restore inclusion.
+But the system crashed. Messages are incomplete, mixed, and written in different languages.
+Only when all messages are understood and connected, Europe can function as one community again.
+Mission: Restore the Penpal Network and activate the Inclusion Protocol.
+Without inclusion, Europe cannot function as one community. You must activate the Inclusion Protocol to restore unity.`;
+      } else {
+        messageDiv.textContent = "Incorrect code. Try again.";
+      }
+    }
+  </script>
+</body>
+</html>
